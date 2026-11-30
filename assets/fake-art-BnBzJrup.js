@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-hePW80VL.js";var t=`/assets/fake_world_board-9OVT4-Ig.jpg`,n=`/assets/fake_world_floor-BEDQvw6k.jpg`,r=e({FAKE_WORLD_ART:()=>i}),i={board:t,floor:n};export{r as n,i as t};
