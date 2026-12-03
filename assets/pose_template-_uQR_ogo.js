@@ -1,0 +1,1 @@
+var e=`/assets/pose_template_gray-DqiUptCw.webp`,t=`/assets/pose_template-bnAr_R8L.webp`;export{e as n,t};
