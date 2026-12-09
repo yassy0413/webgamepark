@@ -1,0 +1,1 @@
+var e=class{s;constructor(e){this.s=e>>>0}get state(){return this.s}next(){this.s=this.s+1831565813>>>0;let e=this.s;return e=Math.imul(e^e>>>15,e|1),e^=e+Math.imul(e^e>>>7,e|61),((e^e>>>14)>>>0)/4294967296}};export{e as t};
