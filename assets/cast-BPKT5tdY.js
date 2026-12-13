@@ -1,1 +1,0 @@
-var e={minion:1,elite:1.25,boss:1.5};export{e as t};

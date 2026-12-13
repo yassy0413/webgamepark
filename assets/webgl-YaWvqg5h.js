@@ -1,0 +1,1 @@
+function e(){return window.__trpgDebug?new URLSearchParams(window.location.search).get(`xz`):null}function t(){if(e()===`nowebgl`)return!1;try{let e=document.createElement(`canvas`),t=e.getContext(`webgl2`)??e.getContext(`webgl`);return t?.getExtension(`WEBGL_lose_context`)?.loseContext(),!!t}catch{return!1}}export{t as n,e as t};
